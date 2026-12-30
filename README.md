@@ -2,7 +2,7 @@
 
 Display control for Windows 10 and 11: resolution, refresh rate, color, HDR and profiles, for one display or several. Free.
 
-- **[Download VEXORA 1.2.0](https://github.com/harel1982-harel/vexora-download/releases/download/v1.2.0/VEXORA-Setup-1.2.0.exe)** (94 MB)
+- **[Download VEXORA 1.2.0](https://github.com/harel1982-harel/vexora-download/raw/main/VEXORA-Setup-1.2.0.exe)** (94 MB)
 - Website: https://display.vexora-app.workers.dev
 - Support: vvexora820@gmail.com
 
